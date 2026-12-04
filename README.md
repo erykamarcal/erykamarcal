@@ -1,16 +1,32 @@
-## Hi there 👋
+# ✨ Olá! Eu sou a Eryka!
 
-<!--
-**erykamarcal/erykamarcal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas apaixonada por tecnologia, por aprender coisas novas e desejo de explorar diferentes possibilidades na área de TI. Atualmente, meus estudos envolvem Java, Spring Boot, APIs REST e bancos de dados.
 
-Here are some ideas to get you started:
+---
+## Tecnologias e Ferramentas
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,spring,javascript,mysql,mongodb,git,github" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interesses
+- Desenvolvimento de software
+- Suporte técnico e Help Desk
+- Aprendizado de novas tecnologias
+---
+
+## Atualmente Explorando
+- Desenvolvimento de aplicações Java com Spring Boot.
+- Criação de endpoints e desenvolvimento de APIs REST.
+- Persistência de dados com JPA e Hibernate.
+- Gerenciamento de dependências e build com Maven.
+- Consumo e integração de APIs.
+
+---
+
+## 📫 Vamos nos conectar?
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se_comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erykamarcal)
+
+---
+
+<div align="center">
+</div>
